@@ -12,9 +12,9 @@ viewport.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button
 
 const autoButton=document.querySelector('#auto-play'),aboutButton=document.querySelector('#about'),aboutDialog=document.querySelector('#about-dialog');
 let playing=false,playFrame=0,playTime=0,playPosition=0;
-function pausePlayback(){playing=false;cancelAnimationFrame(playFrame);playTime=0;autoButton.textContent='Auto Play';autoButton.setAttribute('aria-pressed','false')}
+function pausePlayback(){playing=false;cancelAnimationFrame(playFrame);playTime=0;autoButton.setAttribute('aria-label','播放');autoButton.setAttribute('aria-pressed','false')}
 function playStep(time){if(!playing)return;if(playTime)playPosition+=Math.min(time-playTime,100)*.035;playTime=time;viewport.scrollLeft=playPosition;if(playPosition>=limit()){viewport.scrollLeft=limit();pausePlayback();return}playFrame=requestAnimationFrame(playStep)}
-autoButton.addEventListener('click',()=>{if(playing){pausePlayback();return}if(viewport.scrollLeft>=limit()-1)viewport.scrollLeft=0;playPosition=viewport.scrollLeft;playing=true;playTime=0;autoButton.textContent='Pause';autoButton.setAttribute('aria-pressed','true');playFrame=requestAnimationFrame(playStep)});
+autoButton.addEventListener('click',()=>{if(playing){pausePlayback();return}if(viewport.scrollLeft>=limit()-1)viewport.scrollLeft=0;playPosition=viewport.scrollLeft;playing=true;playTime=0;autoButton.setAttribute('aria-label','暂停');autoButton.setAttribute('aria-pressed','true');playFrame=requestAnimationFrame(playStep)});
 aboutButton.addEventListener('click',()=>{pausePlayback();aboutDialog.showModal()});
 document.querySelector('#close-about').addEventListener('click',()=>aboutDialog.close());
 aboutDialog.addEventListener('click',e=>{const r=aboutDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)aboutDialog.close()});
