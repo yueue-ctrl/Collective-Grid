@@ -15,8 +15,8 @@ footer{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);width:min(
 #viewport:focus-visible{outline:none}
 #position::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,#ddd var(--progress,0%),#333 var(--progress,0%))}
 #position::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:24px;height:24px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M2%202L22%2022M22%202L2%2022%22%20fill%3D%22none%22%20stroke%3D%22%23ddd%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fsvg%3E") center/24px 24px no-repeat;margin-top:-11px;cursor:ew-resize}
-#position::-moz-range-track{height:2px;background:#333}
-#position::-moz-range-progress{height:2px;background:#ddd}
+#position::-moz-range-track{height:2px;background:linear-gradient(to right,#ddd var(--progress,12px),#333 var(--progress,12px))}
+#position::-moz-range-progress{height:2px;background:transparent}
 #position::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M2%202L22%2022M22%202L2%2022%22%20fill%3D%22none%22%20stroke%3D%22%23ddd%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fsvg%3E") center/24px 24px no-repeat;cursor:ew-resize}
 @media(max-width:600px){#strip{padding:0 16px}footer{bottom:22px;width:72vw}}
 /* Valley fold at the center of each spread. */
@@ -47,3 +47,7 @@ button:focus-visible{outline:1px solid #aaa;outline-offset:5px}
 #auto-play .pause-icon{display:none}
 #auto-play[aria-pressed="true"] .play-icon{display:none}
 #auto-play[aria-pressed="true"] .pause-icon{display:block}
+
+#about-dialog h2{font-size:14px;font-weight:400;margin:26px 0 12px}
+#about-dialog ul{padding-left:18px;margin:0 0 24px;font-size:12px;color:#aaa}
+#about-dialog a{color:inherit}
