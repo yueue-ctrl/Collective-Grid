@@ -51,3 +51,8 @@ button:focus-visible{outline:1px solid #aaa;outline-offset:5px}
 #about-dialog h2{font-size:14px;font-weight:400;margin:26px 0 12px}
 #about-dialog ul{padding-left:18px;margin:0 0 24px;font-size:12px;color:#aaa}
 #about-dialog a{color:inherit}
+
+footer{grid-template-columns:auto auto minmax(0,1fr) auto;gap:20px}
+#play-speed{color:#aaa;background:#000;border:0;border-radius:0;padding:6px 0;font:12px Arial,sans-serif;cursor:pointer;width:48px;color-scheme:dark}
+#play-speed:focus-visible{outline:1px solid #aaa;outline-offset:4px}
+@media(max-width:600px){footer{gap:12px}#play-speed{font-size:11px;width:44px}}
