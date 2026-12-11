@@ -1,7 +1,5 @@
 # Collective Grid
 
-A continuous, grayscale reading strip of 59 spreads from two p5.js PDFs, in their original order. Pages meet without gaps. Subtle CSS shading marks each spread’s center fold and the joins between spreads.
+A continuous grayscale strip of 59 spreads. Seamless joins and subtle shading suggest folds at each spread’s center and between spreads. The interface contains only the images and a centered bottom slider.
 
-Open `index.html` in a browser. No build step or external dependencies. Drag the bottom slider, scroll horizontally, drag the strip, or use the arrow keys. The two section buttons jump between PDFs; + / − adjusts the displayed page height. Images retain their proportions.
-
-To host on GitHub Pages, publish the repository root from `main`.
+Open `index.html` in a browser. No build or external dependencies. Use the slider, horizontal scrolling, mouse dragging, or arrow keys to browse. Publish the repository root from `main` for GitHub Pages.

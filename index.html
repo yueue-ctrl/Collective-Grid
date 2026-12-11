@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Collective Grid — 黑白长卷</title>
 <link rel="stylesheet" href="style.css"></head><body>
-<header><div class="title"><strong>p5.js</strong><span>BLACK & WHITE / CONTINUOUS READING</span></div><nav class="parts" aria-label="切换部分"><button data-index="0" class="active">01 / 第一部分</button><button data-index="42">02 / 第二部分</button></nav></header>
 <main id="viewport" tabindex="0" aria-label="横向长卷，可左右拖动或使用方向键"><div id="strip"><figure style="--ratio:3200/2119" aria-label="第 1 个跨页"><img src="assets/pages/001.png" width="3200" height="2119" alt="第 1 个跨页" loading="eager" decoding="async" draggable="false"></figure>
 <figure style="--ratio:3200/2119" aria-label="第 2 个跨页"><img src="assets/pages/002.png" width="3200" height="2119" alt="第 2 个跨页" loading="eager" decoding="async" draggable="false"></figure>
 <figure style="--ratio:3200/2119" aria-label="第 3 个跨页"><img src="assets/pages/003.png" width="3200" height="2119" alt="第 3 个跨页" loading="eager" decoding="async" draggable="false"></figure>
@@ -61,5 +60,5 @@
 <figure style="--ratio:3200/2119" aria-label="第 57 个跨页"><img src="assets/pages/057.png" width="3200" height="2119" alt="第 57 个跨页" loading="lazy" decoding="async" draggable="false"></figure>
 <figure style="--ratio:3200/2119" aria-label="第 58 个跨页"><img src="assets/pages/058.png" width="3200" height="2119" alt="第 58 个跨页" loading="lazy" decoding="async" draggable="false"></figure>
 <figure style="--ratio:3200/2119" aria-label="第 59 个跨页"><img src="assets/pages/059.png" width="3200" height="2119" alt="第 59 个跨页" loading="lazy" decoding="async" draggable="false"></figure></div></main>
-<footer><div class="toolbar"><button class="arrow" id="prev" aria-label="上一个跨页">←</button><input id="position" aria-label="长卷浏览进度" type="range" min="0" max="10000" value="0" step="1"><button class="arrow" id="next" aria-label="下一个跨页">→</button><output id="counter" aria-live="off">01 / 59</output></div><div class="subline"><span class="hint">拖动滑条 · 左右滑动 · ← → 浏览</span><div class="zoom"><button id="smaller" aria-label="缩小页面">−</button><output id="scale">100%</output><button id="larger" aria-label="放大页面">+</button></div></div></footer>
+<footer><input id="position" aria-label="长卷浏览进度" type="range" min="0" max="10000" value="0" step="1"></footer>
 <script src="app.js"></script></body></html>
