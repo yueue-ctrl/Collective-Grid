@@ -26,3 +26,6 @@ figure::before{left:50%;width:clamp(16px,5%,36px);transform:translateX(-50%);bac
 figure:not(:last-child)::after{left:100%;width:clamp(8px,2.2%,16px);z-index:3;background:linear-gradient(90deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.065) 35%,rgba(0,0,0,.015) 70%,transparent 100%)}
 /* Gray divider stock; no simulated content from adjacent pages. */
 figure.divider-paper>img{filter:brightness(.84)}
+
+/* Covers are individual pages, without an artificial center fold. */
+figure.single-page::before{display:none}
