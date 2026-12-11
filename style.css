@@ -14,10 +14,10 @@ footer{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);width:min(
 #position:focus-visible{outline:1px solid #aaa;outline-offset:6px}
 #viewport:focus-visible{outline:none}
 #position::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,#ddd var(--progress,0%),#333 var(--progress,0%))}
-#position::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:24px;height:24px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22black%22%2F%3E%3Cpath%20d%3D%22M1%201H23V23H1ZM1%201L23%2023M23%201L1%2023%22%20fill%3D%22none%22%20stroke%3D%22%23ddd%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fsvg%3E") center/24px 24px no-repeat;margin-top:-11px;cursor:ew-resize}
+#position::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:24px;height:24px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Crect%20width%3D%2224%22%20height%3D%2224%22%20fill%3D%22black%22%2F%3E%3Cpath%20d%3D%22M2%202L22%2022M22%202L2%2022%22%20fill%3D%22none%22%20stroke%3D%22%23ddd%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fsvg%3E") center/24px 24px no-repeat;margin-top:-11px;cursor:ew-resize}
 #position::-moz-range-track{height:2px;background:#333}
 #position::-moz-range-progress{height:2px;background:#ddd}
-#position::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22black%22%2F%3E%3Cpath%20d%3D%22M1%201H23V23H1ZM1%201L23%2023M23%201L1%2023%22%20fill%3D%22none%22%20stroke%3D%22%23ddd%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fsvg%3E") center/24px 24px no-repeat;cursor:ew-resize}
+#position::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Crect%20width%3D%2224%22%20height%3D%2224%22%20fill%3D%22black%22%2F%3E%3Cpath%20d%3D%22M2%202L22%2022M22%202L2%2022%22%20fill%3D%22none%22%20stroke%3D%22%23ddd%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fsvg%3E") center/24px 24px no-repeat;cursor:ew-resize}
 @media(max-width:600px){#strip{padding:0 16px}footer{bottom:22px;width:72vw}}
 /* Valley fold at the center of each spread. */
 figure::before,figure::after{content:"";position:absolute;top:0;bottom:0;pointer-events:none;z-index:2}
@@ -29,3 +29,15 @@ figure.divider-paper>img{filter:brightness(.84)}
 
 /* Covers are individual pages, without an artificial center fold. */
 figure.single-page::before{display:none}
+
+footer{width:min(780px,calc(100vw - 48px));display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:28px}
+footer button{padding:8px 0;border:0;background:none;color:#aaa;font:12px Arial,sans-serif;cursor:pointer;white-space:nowrap}
+footer button:hover,footer button[aria-pressed="true"]{color:#fff}
+button:focus-visible{outline:1px solid #aaa;outline-offset:5px}
+#about-dialog{width:min(520px,calc(100vw - 48px));max-height:80dvh;padding:36px;background:#111;color:#ddd;border:1px solid #333;font:14px/1.65 Arial,sans-serif;overflow:auto}
+#about-dialog::backdrop{background:rgba(0,0,0,.8)}
+#about-dialog h1{font-size:20px;font-weight:400;margin:0 0 24px}
+#about-dialog p{margin:0 0 20px}
+#about-dialog .credit{color:#888;font-size:12px}
+#close-about{display:block;margin:24px 0 0 auto;padding:6px 0;background:none;color:#aaa;border:0;font:12px Arial,sans-serif;cursor:pointer}
+@media(max-width:600px){footer{gap:16px;width:calc(100vw - 32px)}footer button{font-size:11px}#about-dialog{padding:24px}}
