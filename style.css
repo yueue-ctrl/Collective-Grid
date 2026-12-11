@@ -25,6 +25,6 @@ figure::before{left:50%;width:clamp(12px,4%,32px);transform:translateX(-50%);bac
 figure:not(:last-child)::after{right:0;width:clamp(10px,3%,24px);transform:translateX(50%);z-index:3;background:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.04) 20%,rgba(0,0,0,.14) 44%,rgba(0,0,0,.30) 49%,rgba(255,255,255,.18) 51%,rgba(0,0,0,.08) 66%,transparent 100%)}
 
 /* Translucent printed sheets: a faint impression of the following spread. */
-figure.tracing-paper{background:#eee;isolation:isolate}
-figure.tracing-paper>img:not(.paper-bleed){position:relative;z-index:1;opacity:.66}
-figure.tracing-paper>img.paper-bleed{position:absolute;inset:0;z-index:0;opacity:.44;filter:blur(.3px);transform:scaleX(-1);user-select:none}
+figure.tracing-paper{background:#999;isolation:isolate}
+figure.tracing-paper>img:not(.paper-bleed){position:relative;z-index:1;opacity:.66;filter:brightness(.88)}
+figure.tracing-paper>img.paper-bleed{position:absolute;inset:0;z-index:0;opacity:.44;filter:brightness(.88) blur(.3px);transform:scaleX(-1);user-select:none}
